@@ -19,10 +19,9 @@ export function setupBody(element, content) {
 
 		if (Math.hypot(event.clientX - x, event.clientY - y) < threshold) {
 			body.textContent = content;
+			global.velocity = 0;
 
 			show(true);
-
-			//setTimeout(() => show(false), 2000);
 		}
 
 		x = y = undefined;
